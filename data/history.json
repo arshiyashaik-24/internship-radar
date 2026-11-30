@@ -1,6 +1,60 @@
 {
  "events": [
   {
+   "at": "2026-11-30T15:27:21.621Z",
+   "type": "new",
+   "id": "page-tno:78e9e000",
+   "sourceId": "page-tno",
+   "to": "Graduation internship | Buildings, infrastructure or hydraulic structures",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/graduation-internship-buildings/"
+  },
+  {
+   "at": "2026-11-30T15:27:21.621Z",
+   "type": "new",
+   "id": "page-tno:a9760077",
+   "sourceId": "page-tno",
+   "to": "Graduation internship | Harness Engineering for AI-Assisted Legacy Code Refactoring",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/graduation-internship-harness/"
+  },
+  {
+   "at": "2026-11-30T15:27:21.621Z",
+   "type": "new",
+   "id": "page-tno:e2958229",
+   "sourceId": "page-tno",
+   "to": "Internship | Measurement Technician at the Delft Construction Innovation Lab",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-measurement-technician-delft/"
+  },
+  {
+   "at": "2026-11-30T15:27:21.621Z",
+   "type": "new",
+   "id": "page-tno:ebcd6819",
+   "sourceId": "page-tno",
+   "to": "Internship | Materials for Solar methanol production",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-materials-solar-methanol/"
+  },
+  {
+   "at": "2026-11-30T15:27:21.621Z",
+   "type": "new",
+   "id": "page-tno:b2e92ec3",
+   "sourceId": "page-tno",
+   "to": "Internship | Energy-Based Models for Compositional Image Generation",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-energy-based-models/"
+  },
+  {
+   "at": "2026-11-30T15:27:21.621Z",
+   "type": "source_recovered",
+   "sourceId": "wd-nvidia"
+  },
+  {
+   "at": "2026-11-30T15:27:21.621Z",
+   "type": "programme_opened",
+   "programmeId": "tno-internships",
+   "field": "status",
+   "from": "CLOSED",
+   "to": "OPEN NOW",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/graduation-internship-buildings/"
+  },
+  {
    "at": "2026-11-28T12:59:12.811Z",
    "type": "closed",
    "id": "page-tno:0432e5f5",
