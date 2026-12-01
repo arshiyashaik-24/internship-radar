@@ -1,6 +1,56 @@
 {
  "events": [
   {
+   "at": "2026-12-01T22:38:41.591Z",
+   "type": "closed",
+   "id": "gh-imc:4823923101",
+   "sourceId": "gh-imc",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.eu.greenhouse.io/imc/jobs/4823923101",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-01T22:38:41.591Z",
+   "type": "closed",
+   "id": "gh-imc:4823924101",
+   "sourceId": "gh-imc",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.eu.greenhouse.io/imc/jobs/4823924101",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-01T22:38:41.591Z",
+   "type": "closed",
+   "id": "lever-quantinuum:d36cdf8b-3100-4e0f-9b8b-2177a62cd822",
+   "sourceId": "lever-quantinuum",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://jobs.eu.lever.co/quantinuum/d36cdf8b-3100-4e0f-9b8b-2177a62cd822",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-01T22:38:41.591Z",
+   "type": "closed",
+   "id": "lever-quantinuum:8f05efc9-1bea-4bc0-87a3-c77485d7068e",
+   "sourceId": "lever-quantinuum",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://jobs.eu.lever.co/quantinuum/8f05efc9-1bea-4bc0-87a3-c77485d7068e",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-01T22:38:41.591Z",
+   "type": "source_failed",
+   "sourceId": "wd-nvidia",
+   "reason": "HTTP 429 Too Many Requests"
+  },
+  {
    "at": "2026-11-30T15:27:21.621Z",
    "type": "new",
    "id": "page-tno:78e9e000",

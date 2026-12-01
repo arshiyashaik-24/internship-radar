@@ -40,7 +40,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-11-30T15:27:21.621Z",
+  "lastCheckedAt": "2026-12-01T22:38:41.591Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "imc-eu-campus": {
@@ -72,7 +72,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-11-30T15:27:21.621Z",
+  "lastCheckedAt": "2026-12-01T22:38:41.591Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "optiver-amsterdam": {
@@ -111,7 +111,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-11-30T15:27:21.621Z",
+  "lastCheckedAt": "2026-12-01T22:38:41.591Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "flow-amsterdam": {
@@ -128,12 +128,12 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-11-30T15:27:21.621Z",
+  "lastCheckedAt": "2026-12-01T22:38:41.591Z",
   "statusSince": "2026-10-23T09:21:06.979Z"
  },
  "adyen-interns": {
   "status": "NOT YET ANNOUNCED",
-  "reason": "No matching listing on the monitored board as of 2026-11-30. No earlier cycles recorded yet.",
+  "reason": "No matching listing on the monitored board as of 2026-12-01. No earlier cycles recorded yet.",
   "matchingIds": [],
   "openIds": [],
   "observedOpenings": {},
@@ -141,7 +141,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-11-30T15:27:21.621Z",
+  "lastCheckedAt": "2026-12-01T22:38:41.591Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "nxp-nl": {
@@ -383,7 +383,7 @@
  },
  "quantinuum-interns": {
   "status": "OPEN NOW",
-  "reason": "8 matching listings are live on the official board.",
+  "reason": "6 matching listings are live on the official board.",
   "matchingIds": [
    "lever-quantinuum:0540d133-27ae-427e-ab4e-1f56a7bcd884",
    "lever-quantinuum:46b3f32c-a2ad-4d4d-bff6-b1bbebf3e382",
@@ -410,11 +410,9 @@
    "lever-quantinuum:6b28b2e2-482a-40ef-9eb7-886dc4a749ef",
    "lever-quantinuum:84cd4e05-408c-4410-8ac5-176ef8be93d9",
    "lever-quantinuum:ca00d719-ecda-4245-9c41-0da221dc2bb5",
-   "lever-quantinuum:d36cdf8b-3100-4e0f-9b8b-2177a62cd822",
    "lever-quantinuum:dc2d5427-8263-400f-9ca7-501d2e17162f",
    "lever-quantinuum:dc2f6f9e-b409-4640-807d-0339a12dc3cd",
-   "lever-quantinuum:ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107",
-   "lever-quantinuum:8f05efc9-1bea-4bc0-87a3-c77485d7068e"
+   "lever-quantinuum:ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107"
   ],
   "observedOpenings": {
    "2026": {
@@ -456,7 +454,7 @@
   },
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-11-30T15:27:21.621Z",
+  "lastCheckedAt": "2026-12-01T22:38:41.591Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "tno-internships": {
@@ -507,7 +505,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-11-30T15:27:21.621Z",
+  "lastCheckedAt": "2026-12-01T22:38:41.591Z",
   "statusSince": "2026-11-30T15:27:21.621Z"
  },
  "cpp-internships": {

@@ -1,6 +1,51 @@
 {
  "runs": [
   {
+   "id": "2026-12-01T22:38:41.591Z",
+   "startedAt": "2026-12-01T22:38:41.591Z",
+   "finishedAt": "2026-12-01T22:39:40.837Z",
+   "trigger": "schedule",
+   "status": "partial",
+   "scope": "all",
+   "sources": {
+    "ok": 7,
+    "partial": 0,
+    "failed": 5,
+    "total": 12
+   },
+   "newCount": 0,
+   "changedCount": 0,
+   "closedCount": 4,
+   "requests": 36,
+   "errors": [
+    {
+     "sourceId": "wd-nxp",
+     "status": "failed",
+     "error": "HTTP 422 Unprocessable Entity"
+    },
+    {
+     "sourceId": "wd-philips",
+     "status": "failed",
+     "error": "HTTP 429 Too Many Requests"
+    },
+    {
+     "sourceId": "wd-thermofisher",
+     "status": "failed",
+     "error": "HTTP 429 Too Many Requests"
+    },
+    {
+     "sourceId": "wd-nvidia",
+     "status": "failed",
+     "error": "HTTP 429 Too Many Requests"
+    },
+    {
+     "sourceId": "page-cpp",
+     "status": "failed",
+     "error": "HTTP 403 Forbidden"
+    }
+   ]
+  },
+  {
    "id": "2026-11-30T15:27:21.621Z",
    "startedAt": "2026-11-30T15:27:21.621Z",
    "finishedAt": "2026-11-30T15:29:02.081Z",
