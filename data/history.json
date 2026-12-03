@@ -1,6 +1,50 @@
 {
  "events": [
   {
+   "at": "2026-12-03T03:49:22.952Z",
+   "type": "closed",
+   "id": "gh-imc:4667854101",
+   "sourceId": "gh-imc",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.eu.greenhouse.io/imc/jobs/4667854101",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-03T03:49:22.952Z",
+   "type": "closed",
+   "id": "gh-imc:4941205101",
+   "sourceId": "gh-imc",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.eu.greenhouse.io/imc/jobs/4941205101",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-03T03:49:22.952Z",
+   "type": "closed",
+   "id": "gh-imc:4941208101",
+   "sourceId": "gh-imc",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.eu.greenhouse.io/imc/jobs/4941208101",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-03T03:49:22.952Z",
+   "type": "closed",
+   "id": "lever-quantinuum:ca00d719-ecda-4245-9c41-0da221dc2bb5",
+   "sourceId": "lever-quantinuum",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://jobs.eu.lever.co/quantinuum/ca00d719-ecda-4245-9c41-0da221dc2bb5",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
    "at": "2026-12-01T22:38:41.591Z",
    "type": "closed",
    "id": "gh-imc:4823923101",
