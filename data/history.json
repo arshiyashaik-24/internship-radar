@@ -1,6 +1,87 @@
 {
  "events": [
   {
+   "at": "2026-12-05T13:20:29.602Z",
+   "type": "closed",
+   "id": "gh-databricks:6883068002",
+   "sourceId": "gh-databricks",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://databricks.com/company/careers/open-positions/job?gh_jid=6883068002",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-05T13:20:29.602Z",
+   "type": "new",
+   "id": "page-tno:b81236fe",
+   "sourceId": "page-tno",
+   "to": "Internship | Implementing and Documenting GSE Improvements",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/07/internship-implementing-documenting-gse/"
+  },
+  {
+   "at": "2026-12-05T13:20:29.602Z",
+   "type": "reopened",
+   "id": "page-tno:f7f82d87",
+   "sourceId": "page-tno",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/10/internship-pfas-free-firefighting-foam/"
+  },
+  {
+   "at": "2026-12-05T13:20:29.602Z",
+   "type": "closed",
+   "id": "page-tno:78e9e000",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/graduation-internship-buildings/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-05T13:20:29.602Z",
+   "type": "closed",
+   "id": "page-tno:a9760077",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/graduation-internship-harness/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-05T13:20:29.602Z",
+   "type": "closed",
+   "id": "page-tno:b2e92ec3",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-energy-based-models/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-05T13:20:29.602Z",
+   "type": "closed",
+   "id": "page-tno:e2958229",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-measurement-technician-delft/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-05T13:20:29.602Z",
+   "type": "closed",
+   "id": "page-tno:ebcd6819",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-materials-solar-methanol/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
    "at": "2026-12-03T03:49:22.952Z",
    "type": "closed",
    "id": "gh-imc:4667854101",
