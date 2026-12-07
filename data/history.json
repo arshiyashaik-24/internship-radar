@@ -1,6 +1,47 @@
 {
  "events": [
   {
+   "at": "2026-12-07T15:21:11.775Z",
+   "type": "closed",
+   "id": "gh-imc:4936262101",
+   "sourceId": "gh-imc",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.eu.greenhouse.io/imc/jobs/4936262101",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-07T15:21:11.775Z",
+   "type": "closed",
+   "id": "gh-imc:4939846101",
+   "sourceId": "gh-imc",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.eu.greenhouse.io/imc/jobs/4939846101",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-07T15:21:11.775Z",
+   "type": "closed",
+   "id": "gh-optiver:8488699002",
+   "sourceId": "gh-optiver",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.optiver.com/join-us/jobs/8488699002/?gh_jid=8488699002",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-07T15:21:11.775Z",
+   "type": "new",
+   "id": "page-tno:c9c7353e",
+   "sourceId": "page-tno",
+   "to": "Internship | Catalyst development for light-driven production of syngas",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-catalyst-development-light/"
+  },
+  {
    "at": "2026-12-05T13:20:29.602Z",
    "type": "closed",
    "id": "gh-databricks:6883068002",
