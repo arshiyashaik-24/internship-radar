@@ -1,6 +1,36 @@
 {
  "events": [
   {
+   "at": "2026-12-08T15:30:05.700Z",
+   "type": "closed",
+   "id": "gh-imc:4941206101",
+   "sourceId": "gh-imc",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.eu.greenhouse.io/imc/jobs/4941206101",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-08T15:30:05.700Z",
+   "type": "closed",
+   "id": "gh-imc:4975945101",
+   "sourceId": "gh-imc",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.eu.greenhouse.io/imc/jobs/4975945101",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-08T15:30:05.700Z",
+   "type": "new",
+   "id": "page-tno:cbf26b2a",
+   "sourceId": "page-tno",
+   "to": "Internship | Electrochemical conversion of CO₂ to Formate",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-electrochemical-conversion-co/"
+  },
+  {
    "at": "2026-12-07T15:21:11.775Z",
    "type": "closed",
    "id": "gh-imc:4936262101",
