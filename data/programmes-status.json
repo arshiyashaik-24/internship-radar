@@ -37,7 +37,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-08T15:30:05.700Z",
+  "lastCheckedAt": "2026-12-09T17:55:11.374Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "imc-eu-campus": {
@@ -69,7 +69,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-08T15:30:05.700Z",
+  "lastCheckedAt": "2026-12-09T17:55:11.374Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "optiver-amsterdam": {
@@ -107,7 +107,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-08T15:30:05.700Z",
+  "lastCheckedAt": "2026-12-09T17:55:11.374Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "flow-amsterdam": {
@@ -124,12 +124,12 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-08T15:30:05.700Z",
+  "lastCheckedAt": "2026-12-09T17:55:11.374Z",
   "statusSince": "2026-10-23T09:21:06.979Z"
  },
  "adyen-interns": {
   "status": "NOT YET ANNOUNCED",
-  "reason": "No matching listing on the monitored board as of 2026-12-08. No earlier cycles recorded yet.",
+  "reason": "No matching listing on the monitored board as of 2026-12-09. No earlier cycles recorded yet.",
   "matchingIds": [],
   "openIds": [],
   "observedOpenings": {},
@@ -137,7 +137,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-08T15:30:05.700Z",
+  "lastCheckedAt": "2026-12-09T17:55:11.374Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "nxp-nl": {
@@ -281,7 +281,7 @@
  },
  "thermo-eindhoven": {
   "status": "OPEN NOW",
-  "reason": "18 matching listings are live on the official board.",
+  "reason": "22 matching listings are live on the official board.",
   "matchingIds": [
    "wd-thermofisher:R-01366276",
    "wd-thermofisher:R-01366281",
@@ -302,7 +302,11 @@
    "wd-thermofisher:R-01374093",
    "wd-thermofisher:R-01374127",
    "wd-thermofisher:R-01374128",
-   "wd-thermofisher:R-01374133"
+   "wd-thermofisher:R-01374133",
+   "wd-thermofisher:R-01374026",
+   "wd-thermofisher:R-01374038",
+   "wd-thermofisher:R-01374080",
+   "wd-thermofisher:R-01374111"
   ],
   "openIds": [
    "wd-thermofisher:R-01366276",
@@ -322,7 +326,11 @@
    "wd-thermofisher:R-01374093",
    "wd-thermofisher:R-01374127",
    "wd-thermofisher:R-01374128",
-   "wd-thermofisher:R-01374133"
+   "wd-thermofisher:R-01374133",
+   "wd-thermofisher:R-01374026",
+   "wd-thermofisher:R-01374038",
+   "wd-thermofisher:R-01374080",
+   "wd-thermofisher:R-01374111"
   ],
   "observedOpenings": {
    "2026": {
@@ -344,7 +352,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-11-27T13:51:51.981Z",
+  "lastCheckedAt": "2026-12-09T17:55:11.374Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "nvidia-nl-remote": {
@@ -449,7 +457,7 @@
   },
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-08T15:30:05.700Z",
+  "lastCheckedAt": "2026-12-09T17:55:11.374Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "tno-internships": {
@@ -502,7 +510,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-08T15:30:05.700Z",
+  "lastCheckedAt": "2026-12-09T17:55:11.374Z",
   "statusSince": "2026-11-30T15:27:21.621Z"
  },
  "cpp-internships": {

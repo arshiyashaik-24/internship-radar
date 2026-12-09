@@ -1,6 +1,54 @@
 {
  "events": [
   {
+   "at": "2026-12-09T17:55:11.374Z",
+   "type": "closed",
+   "id": "gh-imc:4842595101",
+   "sourceId": "gh-imc",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.eu.greenhouse.io/imc/jobs/4842595101",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-09T17:55:11.374Z",
+   "type": "new",
+   "id": "wd-thermofisher:R-01374026",
+   "sourceId": "wd-thermofisher",
+   "to": "Internship/graduation project for Applied Mathematics/Applied Physics",
+   "evidence": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Internship-graduation-project-for-Applied-Mathematics-Applied-Physics_R-01374026"
+  },
+  {
+   "at": "2026-12-09T17:55:11.374Z",
+   "type": "new",
+   "id": "wd-thermofisher:R-01374111",
+   "sourceId": "wd-thermofisher",
+   "to": "AI intern autonomous diagnostics",
+   "evidence": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111"
+  },
+  {
+   "at": "2026-12-09T17:55:11.374Z",
+   "type": "new",
+   "id": "wd-thermofisher:R-01374038",
+   "sourceId": "wd-thermofisher",
+   "to": "Intern Software Engineer – AI Escalation Support",
+   "evidence": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038"
+  },
+  {
+   "at": "2026-12-09T17:55:11.374Z",
+   "type": "new",
+   "id": "wd-thermofisher:R-01374080",
+   "sourceId": "wd-thermofisher",
+   "to": "Intern, Computational / Data Scientist for Transmission Electron Microscopy (Materials Science)",
+   "evidence": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Computational---Data-Scientist-for-Transmission-Electron-Microscopy--Materials-Science-_R-01374080"
+  },
+  {
+   "at": "2026-12-09T17:55:11.374Z",
+   "type": "source_recovered",
+   "sourceId": "wd-thermofisher"
+  },
+  {
    "at": "2026-12-08T15:30:05.700Z",
    "type": "closed",
    "id": "gh-imc:4941206101",
