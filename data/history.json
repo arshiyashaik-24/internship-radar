@@ -1,6 +1,53 @@
 {
  "events": [
   {
+   "at": "2026-12-10T19:41:43.175Z",
+   "type": "closed",
+   "id": "gh-flowtraders:8047166",
+   "sourceId": "gh-flowtraders",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.greenhouse.io/flowtraders/jobs/8047166",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-10T19:41:43.175Z",
+   "type": "new",
+   "id": "page-tno:bbf9f5a0",
+   "sourceId": "page-tno",
+   "to": "Internship | Design aerospace feed system",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/09/internship-design-aerospace-feed-system/"
+  },
+  {
+   "at": "2026-12-10T19:41:43.175Z",
+   "type": "closed",
+   "id": "page-tno:f7f82d87",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/10/internship-pfas-free-firefighting-foam/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-10T19:41:43.175Z",
+   "type": "closed",
+   "id": "page-tno:b81236fe",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/07/internship-implementing-documenting-gse/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-10T19:41:43.175Z",
+   "type": "source_failed",
+   "sourceId": "wd-thermofisher",
+   "reason": "HTTP 429 Too Many Requests"
+  },
+  {
    "at": "2026-12-09T17:55:11.374Z",
    "type": "closed",
    "id": "gh-imc:4842595101",
