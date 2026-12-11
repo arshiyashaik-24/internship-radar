@@ -1,6 +1,25 @@
 {
  "events": [
   {
+   "at": "2026-12-11T20:53:43.776Z",
+   "type": "new",
+   "id": "lever-quantinuum:4176f193-f228-407f-8fe5-1ed01c28f43f",
+   "sourceId": "lever-quantinuum",
+   "to": "Internship Opportunities with Quantinuum 2027 - UK/Germany (copy)",
+   "evidence": "https://jobs.eu.lever.co/quantinuum/4176f193-f228-407f-8fe5-1ed01c28f43f"
+  },
+  {
+   "at": "2026-12-11T20:53:43.776Z",
+   "type": "closed",
+   "id": "lever-quantinuum:dc2f6f9e-b409-4640-807d-0339a12dc3cd",
+   "sourceId": "lever-quantinuum",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://jobs.eu.lever.co/quantinuum/dc2f6f9e-b409-4640-807d-0339a12dc3cd",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
    "at": "2026-12-10T19:41:43.175Z",
    "type": "closed",
    "id": "gh-flowtraders:8047166",
