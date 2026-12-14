@@ -1,6 +1,30 @@
 {
  "events": [
   {
+   "at": "2026-12-14T20:53:12.063Z",
+   "type": "new",
+   "id": "page-tno:f92e6f0d",
+   "sourceId": "page-tno",
+   "to": "Internship | Teaching a Drone Where to Look for Better 3D Reconstructions",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/09/internship-teaching-drone-where-look/"
+  },
+  {
+   "at": "2026-12-14T20:53:12.063Z",
+   "type": "new",
+   "id": "page-tno:fa57fd5b",
+   "sourceId": "page-tno",
+   "to": "Graduation Internship | Motion and cognition in flight simulators",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/12/internship-motion-cognition-flight/"
+  },
+  {
+   "at": "2026-12-14T20:53:12.063Z",
+   "type": "new",
+   "id": "page-tno:b7390e44",
+   "sourceId": "page-tno",
+   "to": "Graduation Internship | Nutrition, gut microbiome and satiety",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/graduation-internship-nutrition-gut/"
+  },
+  {
    "at": "2026-12-11T20:53:43.776Z",
    "type": "new",
    "id": "lever-quantinuum:4176f193-f228-407f-8fe5-1ed01c28f43f",

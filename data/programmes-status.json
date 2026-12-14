@@ -37,7 +37,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-13T19:05:39.691Z",
+  "lastCheckedAt": "2026-12-14T20:53:12.063Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "imc-eu-campus": {
@@ -69,7 +69,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-13T19:05:39.691Z",
+  "lastCheckedAt": "2026-12-14T20:53:12.063Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "optiver-amsterdam": {
@@ -107,7 +107,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-13T19:05:39.691Z",
+  "lastCheckedAt": "2026-12-14T20:53:12.063Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "flow-amsterdam": {
@@ -124,12 +124,12 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-13T19:05:39.691Z",
+  "lastCheckedAt": "2026-12-14T20:53:12.063Z",
   "statusSince": "2026-10-23T09:21:06.979Z"
  },
  "adyen-interns": {
   "status": "NOT YET ANNOUNCED",
-  "reason": "No matching listing on the monitored board as of 2026-12-13. No earlier cycles recorded yet.",
+  "reason": "No matching listing on the monitored board as of 2026-12-14. No earlier cycles recorded yet.",
   "matchingIds": [],
   "openIds": [],
   "observedOpenings": {},
@@ -137,7 +137,7 @@
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-13T19:05:39.691Z",
+  "lastCheckedAt": "2026-12-14T20:53:12.063Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "nxp-nl": {
@@ -458,12 +458,12 @@
   },
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-13T19:05:39.691Z",
+  "lastCheckedAt": "2026-12-14T20:53:12.063Z",
   "statusSince": "2026-10-09T10:35:54.930Z"
  },
  "tno-internships": {
   "status": "OPEN NOW",
-  "reason": "3 matching listings are live on the official board.",
+  "reason": "6 matching listings are live on the official board.",
   "matchingIds": [
    "page-tno:0432e5f5",
    "page-tno:d33c2a8b",
@@ -499,19 +499,25 @@
    "page-tno:b81236fe",
    "page-tno:c9c7353e",
    "page-tno:cbf26b2a",
-   "page-tno:bbf9f5a0"
+   "page-tno:bbf9f5a0",
+   "page-tno:b7390e44",
+   "page-tno:f92e6f0d",
+   "page-tno:fa57fd5b"
   ],
   "openIds": [
    "page-tno:c9c7353e",
    "page-tno:cbf26b2a",
-   "page-tno:bbf9f5a0"
+   "page-tno:bbf9f5a0",
+   "page-tno:b7390e44",
+   "page-tno:f92e6f0d",
+   "page-tno:fa57fd5b"
   ],
   "observedOpenings": {},
   "evidence": [],
   "prediction": null,
   "announced": null,
   "daysUntilOpening": null,
-  "lastCheckedAt": "2026-12-13T19:05:39.691Z",
+  "lastCheckedAt": "2026-12-14T20:53:12.063Z",
   "statusSince": "2026-11-30T15:27:21.621Z"
  },
  "cpp-internships": {
