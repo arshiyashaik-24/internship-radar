@@ -1,6 +1,100 @@
 {
  "events": [
   {
+   "at": "2026-12-16T00:22:33.938Z",
+   "type": "new",
+   "id": "page-tno:98d87cb0",
+   "sourceId": "page-tno",
+   "to": "Graduation Internship | Marketing & Communication at TNO-ESI",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/12/graduation-internship-marketing/"
+  },
+  {
+   "at": "2026-12-16T00:22:33.938Z",
+   "type": "new",
+   "id": "page-tno:b3ac5fae",
+   "sourceId": "page-tno",
+   "to": "Internship | Developing new materials for supercapacitors",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/12/internship-developing-new-materials/"
+  },
+  {
+   "at": "2026-12-16T00:22:33.938Z",
+   "type": "reopened",
+   "id": "page-tno:a9760077",
+   "sourceId": "page-tno",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/graduation-internship-harness/"
+  },
+  {
+   "at": "2026-12-16T00:22:33.938Z",
+   "type": "new",
+   "id": "page-tno:0ceb539b",
+   "sourceId": "page-tno",
+   "to": "Internship | Formal verification of hardware security",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/12/internship-formal-verification-hardware/"
+  },
+  {
+   "at": "2026-12-16T00:22:33.938Z",
+   "type": "new",
+   "id": "page-tno:f62ebdab",
+   "sourceId": "page-tno",
+   "to": "Internship | In-House Molecular Contamination Analysis Feasibility Study",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/12/internship-house-molecular-contamination/"
+  },
+  {
+   "at": "2026-12-16T00:22:33.938Z",
+   "type": "closed",
+   "id": "page-tno:c9c7353e",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-catalyst-development-light/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-16T00:22:33.938Z",
+   "type": "closed",
+   "id": "page-tno:cbf26b2a",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-electrochemical-conversion-co/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-16T00:22:33.938Z",
+   "type": "closed",
+   "id": "page-tno:bbf9f5a0",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/09/internship-design-aerospace-feed-system/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-16T00:22:33.938Z",
+   "type": "closed",
+   "id": "page-tno:f92e6f0d",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/09/internship-teaching-drone-where-look/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-16T00:22:33.938Z",
+   "type": "closed",
+   "id": "page-tno:fa57fd5b",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/12/internship-motion-cognition-flight/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
    "at": "2026-12-14T20:53:12.063Z",
    "type": "new",
    "id": "page-tno:f92e6f0d",
