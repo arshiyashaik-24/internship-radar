@@ -1,6 +1,14 @@
 {
  "events": [
   {
+   "at": "2026-12-16T15:23:56.849Z",
+   "type": "new",
+   "id": "page-tno:e8771279",
+   "sourceId": "page-tno",
+   "to": "Internship | Pluggable Optical Connection for Photonic Integrated Circuits",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/internship-pluggable-optical-connection/"
+  },
+  {
    "at": "2026-12-16T00:22:33.938Z",
    "type": "new",
    "id": "page-tno:98d87cb0",
