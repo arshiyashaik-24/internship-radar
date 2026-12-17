@@ -1,6 +1,33 @@
 {
  "events": [
   {
+   "at": "2026-12-17T10:57:57.917Z",
+   "type": "closed",
+   "id": "gh-optiver:8623923002",
+   "sourceId": "gh-optiver",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.optiver.com/join-us/jobs/8623923002/?gh_jid=8623923002",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-17T10:57:57.917Z",
+   "type": "closed",
+   "id": "gh-optiver:8644376002",
+   "sourceId": "gh-optiver",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.optiver.com/join-us/jobs/8644376002/?gh_jid=8644376002",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-17T10:57:57.917Z",
+   "type": "source_recovered",
+   "sourceId": "wd-thermofisher"
+  },
+  {
    "at": "2026-12-16T15:23:56.849Z",
    "type": "new",
    "id": "page-tno:e8771279",
