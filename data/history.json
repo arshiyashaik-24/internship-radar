@@ -1,6 +1,12 @@
 {
  "events": [
   {
+   "at": "2026-12-18T10:33:12.190Z",
+   "type": "source_failed",
+   "sourceId": "wd-thermofisher",
+   "reason": "HTTP 429 Too Many Requests"
+  },
+  {
    "at": "2026-12-17T10:57:57.917Z",
    "type": "closed",
    "id": "gh-optiver:8623923002",
