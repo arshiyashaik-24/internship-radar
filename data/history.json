@@ -1,6 +1,39 @@
 {
  "events": [
   {
+   "at": "2026-12-19T10:02:31.977Z",
+   "type": "closed",
+   "id": "gh-optiver:8402114002",
+   "sourceId": "gh-optiver",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.optiver.com/join-us/jobs/8402114002/?gh_jid=8402114002",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-19T10:02:31.977Z",
+   "type": "closed",
+   "id": "gh-optiver:8641352002",
+   "sourceId": "gh-optiver",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.optiver.com/join-us/jobs/8641352002/?gh_jid=8641352002",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-19T10:02:31.977Z",
+   "type": "closed",
+   "id": "page-tno:b7390e44",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/graduation-internship-nutrition-gut/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
    "at": "2026-12-18T10:33:12.190Z",
    "type": "source_failed",
    "sourceId": "wd-thermofisher",
