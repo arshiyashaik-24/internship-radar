@@ -1,17 +1,23 @@
 {
  "gh-imc": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "ok",
-  "durationMs": 1215,
-  "lastSuccessAt": "2026-12-20T10:08:47.706Z",
+  "durationMs": 1224,
+  "lastSuccessAt": "2026-12-21T11:49:16.546Z",
   "consecutiveFailures": 0,
   "listingsFound": 15,
-  "scanned": 135,
+  "scanned": 136,
   "lastError": null,
   "lastErrorCode": null,
   "health": "healthy",
   "recovered": false,
   "history": [
+   {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "ok",
+    "found": 15,
+    "error": null
+   },
    {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "ok",
@@ -185,28 +191,28 @@
     "status": "ok",
     "found": 25,
     "error": null
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
-    "status": "ok",
-    "found": 25,
-    "error": null
    }
   ]
  },
  "gh-optiver": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "ok",
-  "durationMs": 1090,
-  "lastSuccessAt": "2026-12-20T10:08:47.706Z",
+  "durationMs": 1126,
+  "lastSuccessAt": "2026-12-21T11:49:16.546Z",
   "consecutiveFailures": 0,
   "listingsFound": 11,
-  "scanned": 131,
+  "scanned": 130,
   "lastError": null,
   "lastErrorCode": null,
   "health": "healthy",
   "recovered": false,
   "history": [
+   {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "ok",
+    "found": 11,
+    "error": null
+   },
    {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "ok",
@@ -380,20 +386,14 @@
     "status": "ok",
     "found": 16,
     "error": null
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
-    "status": "ok",
-    "found": 16,
-    "error": null
    }
   ]
  },
  "gh-flowtraders": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "ok",
-  "durationMs": 1034,
-  "lastSuccessAt": "2026-12-20T10:08:47.706Z",
+  "durationMs": 990,
+  "lastSuccessAt": "2026-12-21T11:49:16.546Z",
   "consecutiveFailures": 0,
   "listingsFound": 2,
   "scanned": 43,
@@ -403,6 +403,12 @@
   "recovered": false,
   "history": [
    {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "ok",
+    "found": 2,
+    "error": null
+   },
+   {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "ok",
     "found": 2,
@@ -572,12 +578,6 @@
    },
    {
     "at": "2026-11-21T12:39:30.679Z",
-    "status": "ok",
-    "found": 3,
-    "error": null
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
     "status": "ok",
     "found": 3,
     "error": null
@@ -585,18 +585,24 @@
   ]
  },
  "gh-adyen": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "ok",
-  "durationMs": 1151,
-  "lastSuccessAt": "2026-12-20T10:08:47.706Z",
+  "durationMs": 1145,
+  "lastSuccessAt": "2026-12-21T11:49:16.546Z",
   "consecutiveFailures": 0,
   "listingsFound": 0,
-  "scanned": 207,
+  "scanned": 201,
   "lastError": null,
   "lastErrorCode": null,
   "health": "healthy",
   "recovered": false,
   "history": [
+   {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "ok",
+    "found": 0,
+    "error": null
+   },
    {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "ok",
@@ -767,12 +773,6 @@
    },
    {
     "at": "2026-11-21T12:39:30.679Z",
-    "status": "ok",
-    "found": 0,
-    "error": null
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
     "status": "ok",
     "found": 0,
     "error": null
@@ -780,18 +780,24 @@
   ]
  },
  "gh-databricks": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "ok",
-  "durationMs": 1318,
-  "lastSuccessAt": "2026-12-20T10:08:47.706Z",
+  "durationMs": 1384,
+  "lastSuccessAt": "2026-12-21T11:49:16.546Z",
   "consecutiveFailures": 0,
   "listingsFound": 12,
-  "scanned": 745,
+  "scanned": 742,
   "lastError": null,
   "lastErrorCode": null,
   "health": "healthy",
   "recovered": false,
   "history": [
+   {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "ok",
+    "found": 12,
+    "error": null
+   },
    {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "ok",
@@ -965,20 +971,14 @@
     "status": "ok",
     "found": 13,
     "error": null
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
-    "status": "ok",
-    "found": 13,
-    "error": null
    }
   ]
  },
  "lever-quantinuum": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "ok",
-  "durationMs": 2327,
-  "lastSuccessAt": "2026-12-20T10:08:47.706Z",
+  "durationMs": 2324,
+  "lastSuccessAt": "2026-12-21T11:49:16.546Z",
   "consecutiveFailures": 0,
   "listingsFound": 5,
   "scanned": 123,
@@ -987,6 +987,12 @@
   "health": "healthy",
   "recovered": false,
   "history": [
+   {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "ok",
+    "found": 5,
+    "error": null
+   },
    {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "ok",
@@ -1160,21 +1166,15 @@
     "status": "ok",
     "found": 11,
     "error": null
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
-    "status": "ok",
-    "found": 11,
-    "error": null
    }
   ]
  },
  "wd-nxp": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "failed",
-  "durationMs": 13364,
+  "durationMs": 13143,
   "lastSuccessAt": "2026-11-07T11:03:57.028Z",
-  "consecutiveFailures": 42,
+  "consecutiveFailures": 43,
   "listingsFound": 8,
   "scanned": 57,
   "lastError": "HTTP 429 Too Many Requests",
@@ -1183,6 +1183,12 @@
   "recovered": false,
   "history": [
    {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "failed",
+    "found": 0,
+    "error": "HTTP 429 Too Many Requests"
+   },
+   {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "failed",
     "found": 0,
@@ -1355,21 +1361,15 @@
     "status": "failed",
     "found": 0,
     "error": "HTTP 429 Too Many Requests"
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
-    "status": "failed",
-    "found": 0,
-    "error": "HTTP 429 Too Many Requests"
    }
   ]
  },
  "wd-philips": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "failed",
-  "durationMs": 14817,
+  "durationMs": 13492,
   "lastSuccessAt": "2026-11-15T11:57:14.997Z",
-  "consecutiveFailures": 34,
+  "consecutiveFailures": 35,
   "listingsFound": 16,
   "scanned": 89,
   "lastError": "HTTP 429 Too Many Requests",
@@ -1378,6 +1378,12 @@
   "recovered": false,
   "history": [
    {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "failed",
+    "found": 0,
+    "error": "HTTP 429 Too Many Requests"
+   },
+   {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "failed",
     "found": 0,
@@ -1550,21 +1556,15 @@
     "status": "failed",
     "found": 0,
     "error": "HTTP 429 Too Many Requests"
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
-    "status": "failed",
-    "found": 0,
-    "error": "HTTP 429 Too Many Requests"
    }
   ]
  },
  "wd-thermofisher": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "failed",
-  "durationMs": 12320,
+  "durationMs": 24843,
   "lastSuccessAt": "2026-12-17T10:57:57.917Z",
-  "consecutiveFailures": 3,
+  "consecutiveFailures": 4,
   "listingsFound": 8,
   "scanned": 79,
   "lastError": "HTTP 429 Too Many Requests",
@@ -1572,6 +1572,12 @@
   "health": "failing",
   "recovered": false,
   "history": [
+   {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "failed",
+    "found": 0,
+    "error": "HTTP 429 Too Many Requests"
+   },
    {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "failed",
@@ -1745,21 +1751,15 @@
     "status": "failed",
     "found": 0,
     "error": "HTTP 429 Too Many Requests"
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
-    "status": "failed",
-    "found": 0,
-    "error": "HTTP 429 Too Many Requests"
    }
   ]
  },
  "wd-nvidia": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "failed",
-  "durationMs": 12622,
+  "durationMs": 12312,
   "lastSuccessAt": "2026-11-30T15:27:21.621Z",
-  "consecutiveFailures": 19,
+  "consecutiveFailures": 20,
   "listingsFound": 0,
   "scanned": 4,
   "lastError": "HTTP 429 Too Many Requests",
@@ -1767,6 +1767,12 @@
   "health": "failing",
   "recovered": false,
   "history": [
+   {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "failed",
+    "found": 0,
+    "error": "HTTP 429 Too Many Requests"
+   },
    {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "failed",
@@ -1940,20 +1946,14 @@
     "status": "failed",
     "found": 0,
     "error": "HTTP 429 Too Many Requests"
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
-    "status": "failed",
-    "found": 0,
-    "error": "HTTP 429 Too Many Requests"
    }
   ]
  },
  "page-tno": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "ok",
-  "durationMs": 2831,
-  "lastSuccessAt": "2026-12-20T10:08:47.706Z",
+  "durationMs": 3665,
+  "lastSuccessAt": "2026-12-21T11:49:16.546Z",
   "consecutiveFailures": 0,
   "listingsFound": 6,
   "scanned": 10,
@@ -1963,6 +1963,12 @@
   "recovered": false,
   "history": [
    {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "ok",
+    "found": 6,
+    "error": null
+   },
+   {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "ok",
     "found": 6,
@@ -2132,12 +2138,6 @@
    },
    {
     "at": "2026-11-21T12:39:30.679Z",
-    "status": "ok",
-    "found": 0,
-    "error": null
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
     "status": "ok",
     "found": 0,
     "error": null
@@ -2145,15 +2145,21 @@
   ]
  },
  "page-cpp": {
-  "lastAttemptAt": "2026-12-20T10:08:47.706Z",
+  "lastAttemptAt": "2026-12-21T11:49:16.546Z",
   "lastStatus": "failed",
-  "durationMs": 1569,
-  "consecutiveFailures": 73,
+  "durationMs": 1577,
+  "consecutiveFailures": 74,
   "lastError": "No vacancy links matched the pattern on https://jobs.cpp.canon/search/?locale=en_GB&optionsFacetsDD_customfield3=Internship&searchResultView=LIST&pageNumber=0&sortBy=date — the page layout may have changed, or the page loads its list with JavaScript.",
   "lastErrorCode": "no_links",
   "health": "failing",
   "recovered": false,
   "history": [
+   {
+    "at": "2026-12-21T11:49:16.546Z",
+    "status": "failed",
+    "found": 0,
+    "error": "No vacancy links matched the pattern on https://jobs.cpp.canon/search/?locale=en_GB&optionsFacetsDD_customfield3=Internship&searchResultView=LIST&pageNumber=0&sortBy=date — the page layout may have changed, or the page loads its list with JavaScript."
+   },
    {
     "at": "2026-12-20T10:08:47.706Z",
     "status": "failed",
@@ -2324,12 +2330,6 @@
    },
    {
     "at": "2026-11-21T12:39:30.679Z",
-    "status": "failed",
-    "found": 0,
-    "error": "No vacancy links matched the pattern on https://jobs.cpp.canon/search/?locale=en_GB&optionsFacetsDD_customfield3=Internship&searchResultView=LIST&pageNumber=0&sortBy=date — the page layout may have changed, or the page loads its list with JavaScript."
-   },
-   {
-    "at": "2026-11-20T12:53:32.990Z",
     "status": "failed",
     "found": 0,
     "error": "No vacancy links matched the pattern on https://jobs.cpp.canon/search/?locale=en_GB&optionsFacetsDD_customfield3=Internship&searchResultView=LIST&pageNumber=0&sortBy=date — the page layout may have changed, or the page loads its list with JavaScript."
