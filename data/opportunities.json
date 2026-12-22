@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T11:49:16.546Z",
+ "generatedAt": "2026-12-22T11:37:41.694Z",
  "items": [
   {
    "id": "gh-databricks:6866531002",
@@ -143,8 +143,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -297,13 +297,13 @@
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
    "lastSeenAt": "2026-12-21T11:49:16.546Z",
    "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
-   "missedRuns": 0,
-   "closedAt": null,
+   "missedRuns": 1,
+   "closedAt": "2026-12-22T11:37:41.694Z",
    "evidenceUrls": [
     "https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002",
     "https://boards-api.greenhouse.io/v1/boards/databricks/jobs/6866534002"
    ],
-   "status": "open",
+   "status": "closed",
    "duplicateOf": null
   },
   {
@@ -583,8 +583,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -731,8 +731,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -879,8 +879,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -1016,8 +1016,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -1153,8 +1153,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -1453,8 +1453,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -1602,8 +1602,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -1744,8 +1744,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -2167,8 +2167,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -2314,8 +2314,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -2452,8 +2452,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -3185,8 +3185,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -3338,8 +3338,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -3491,8 +3491,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -3647,8 +3647,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -3806,8 +3806,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -4390,8 +4390,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -5117,8 +5117,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -5269,8 +5269,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -5405,8 +5405,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -5685,8 +5685,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -5830,8 +5830,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -7327,8 +7327,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -7473,8 +7473,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -7772,8 +7772,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -7925,8 +7925,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -8224,8 +8224,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -8371,8 +8371,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -8522,8 +8522,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -8670,8 +8670,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -9524,8 +9524,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -9665,8 +9665,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -10661,13 +10661,13 @@
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
    "lastSeenAt": "2026-12-21T11:49:16.546Z",
    "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
-   "missedRuns": 0,
-   "closedAt": null,
+   "missedRuns": 1,
+   "closedAt": "2026-12-22T11:37:41.694Z",
    "evidenceUrls": [
     "https://jobs.eu.lever.co/quantinuum/dc2d5427-8263-400f-9ca7-501d2e17162f",
     "https://api.eu.lever.co/v0/postings/quantinuum/dc2d5427-8263-400f-9ca7-501d2e17162f"
    ],
-   "status": "open",
+   "status": "closed",
    "duplicateOf": null
   },
   {
@@ -10944,8 +10944,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-09T10:35:54.930Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -16588,8 +16588,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-10T10:36:54.714Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -16884,8 +16884,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-13T11:48:42.014Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -17482,13 +17482,13 @@
    "firstSeenAt": "2026-10-14T09:31:18.625Z",
    "lastSeenAt": "2026-12-21T11:49:16.546Z",
    "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
-   "missedRuns": 0,
-   "closedAt": null,
+   "missedRuns": 1,
+   "closedAt": "2026-12-22T11:37:41.694Z",
    "evidenceUrls": [
     "https://job-boards.greenhouse.io/flowtraders/jobs/8260920",
     "https://boards-api.greenhouse.io/v1/boards/flowtraders/jobs/8260920"
    ],
-   "status": "open",
+   "status": "closed",
    "duplicateOf": null
   },
   {
@@ -18639,8 +18639,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-21T09:22:04.911Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -18796,8 +18796,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-21T09:22:04.911Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -19238,8 +19238,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-10-23T09:21:06.979Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -21214,8 +21214,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-11-05T12:21:22.224Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -23637,8 +23637,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-11-16T12:45:45.766Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -25032,8 +25032,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-12-11T20:53:43.776Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -28993,8 +28993,8 @@
     "confidence": "high"
    },
    "firstSeenAt": "2026-11-30T15:27:21.621Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -30539,8 +30539,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-12-16T00:22:33.938Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -30675,8 +30675,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-12-16T00:22:33.938Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -30815,8 +30815,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-12-16T00:22:33.938Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -30953,8 +30953,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-12-16T00:22:33.938Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [
@@ -31091,8 +31091,8 @@
     "confidence": "medium"
    },
    "firstSeenAt": "2026-12-16T15:23:56.849Z",
-   "lastSeenAt": "2026-12-21T11:49:16.546Z",
-   "lastVerifiedAt": "2026-12-21T11:49:16.546Z",
+   "lastSeenAt": "2026-12-22T11:37:41.694Z",
+   "lastVerifiedAt": "2026-12-22T11:37:41.694Z",
    "missedRuns": 0,
    "closedAt": null,
    "evidenceUrls": [

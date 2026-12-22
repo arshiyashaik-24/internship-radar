@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "at": "2026-12-22T11:37:41.694Z",
+   "type": "closed",
+   "id": "gh-flowtraders:8260920",
+   "sourceId": "gh-flowtraders",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://job-boards.greenhouse.io/flowtraders/jobs/8260920",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-22T11:37:41.694Z",
+   "type": "closed",
+   "id": "gh-databricks:6866534002",
+   "sourceId": "gh-databricks",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-22T11:37:41.694Z",
+   "type": "closed",
+   "id": "lever-quantinuum:dc2d5427-8263-400f-9ca7-501d2e17162f",
+   "sourceId": "lever-quantinuum",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://jobs.eu.lever.co/quantinuum/dc2d5427-8263-400f-9ca7-501d2e17162f",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-22T11:37:41.694Z",
+   "type": "programme_status",
+   "programmeId": "flow-amsterdam",
+   "field": "status",
+   "from": "OPEN NOW",
+   "to": "CLOSED",
+   "evidence": "https://job-boards.greenhouse.io/flowtraders"
+  },
+  {
    "at": "2026-12-19T10:02:31.977Z",
    "type": "closed",
    "id": "gh-optiver:8402114002",
