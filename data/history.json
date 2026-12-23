@@ -1,6 +1,36 @@
 {
  "events": [
   {
+   "at": "2026-12-23T11:28:45.405Z",
+   "type": "closed",
+   "id": "gh-optiver:8642260002",
+   "sourceId": "gh-optiver",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.optiver.com/join-us/jobs/8642260002/?gh_jid=8642260002",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-23T11:28:45.405Z",
+   "type": "new",
+   "id": "page-tno:9717aced",
+   "sourceId": "page-tno",
+   "to": "Graduation Internship | Determining biomechanical loads during load carriage",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/12/internship-determining-biomechanical/"
+  },
+  {
+   "at": "2026-12-23T11:28:45.405Z",
+   "type": "closed",
+   "id": "page-tno:a9760077",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/11/graduation-internship-harness/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
    "at": "2026-12-22T11:37:41.694Z",
    "type": "closed",
    "id": "gh-flowtraders:8260920",

@@ -1,6 +1,51 @@
 {
  "runs": [
   {
+   "id": "2026-12-23T11:28:45.405Z",
+   "startedAt": "2026-12-23T11:28:45.405Z",
+   "finishedAt": "2026-12-23T11:30:22.355Z",
+   "trigger": "schedule",
+   "status": "partial",
+   "scope": "all",
+   "sources": {
+    "ok": 7,
+    "partial": 0,
+    "failed": 5,
+    "total": 12
+   },
+   "newCount": 1,
+   "changedCount": 0,
+   "closedCount": 2,
+   "requests": 40,
+   "errors": [
+    {
+     "sourceId": "wd-nxp",
+     "status": "failed",
+     "error": "HTTP 429 Too Many Requests"
+    },
+    {
+     "sourceId": "wd-philips",
+     "status": "failed",
+     "error": "HTTP 429 Too Many Requests"
+    },
+    {
+     "sourceId": "wd-thermofisher",
+     "status": "failed",
+     "error": "HTTP 429 Too Many Requests"
+    },
+    {
+     "sourceId": "wd-nvidia",
+     "status": "failed",
+     "error": "HTTP 429 Too Many Requests"
+    },
+    {
+     "sourceId": "page-cpp",
+     "status": "failed",
+     "error": "Could not read robots.txt: fetch failed"
+    }
+   ]
+  },
+  {
    "id": "2026-12-22T11:37:41.694Z",
    "startedAt": "2026-12-22T11:37:41.694Z",
    "finishedAt": "2026-12-22T11:38:48.629Z",
