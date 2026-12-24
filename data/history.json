@@ -1,6 +1,17 @@
 {
  "events": [
   {
+   "at": "2026-12-24T11:28:51.197Z",
+   "type": "closed",
+   "id": "lever-quantinuum:6b28b2e2-482a-40ef-9eb7-886dc4a749ef",
+   "sourceId": "lever-quantinuum",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://jobs.eu.lever.co/quantinuum/6b28b2e2-482a-40ef-9eb7-886dc4a749ef",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
    "at": "2026-12-23T11:28:45.405Z",
    "type": "closed",
    "id": "gh-optiver:8642260002",
