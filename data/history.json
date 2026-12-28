@@ -1,6 +1,17 @@
 {
  "events": [
   {
+   "at": "2026-12-28T13:07:22.553Z",
+   "type": "closed",
+   "id": "page-tno:98d87cb0",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/12/graduation-internship-marketing/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
    "at": "2026-12-24T11:28:51.197Z",
    "type": "closed",
    "id": "lever-quantinuum:6b28b2e2-482a-40ef-9eb7-886dc4a749ef",
