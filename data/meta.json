@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "lastRunAt": "2026-12-29T12:33:34.185Z",
+ "lastRunAt": "2026-12-30T11:53:04.244Z",
  "lastRunStatus": "partial",
  "lastSuccessfulRunAt": null,
- "lastDataRefreshAt": "2026-12-29T12:33:34.185Z",
+ "lastDataRefreshAt": "2026-12-30T11:53:04.244Z",
  "targetCycle": 2027,
  "counts": {
   "stored": 217,
-  "open": 89,
+  "open": 87,
   "automatedSources": 12,
   "manualSources": 16
  }

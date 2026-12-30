@@ -1,6 +1,28 @@
 {
  "events": [
   {
+   "at": "2026-12-30T11:53:04.244Z",
+   "type": "closed",
+   "id": "lever-quantinuum:84cd4e05-408c-4410-8ac5-176ef8be93d9",
+   "sourceId": "lever-quantinuum",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://jobs.eu.lever.co/quantinuum/84cd4e05-408c-4410-8ac5-176ef8be93d9",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
+   "at": "2026-12-30T11:53:04.244Z",
+   "type": "closed",
+   "id": "page-tno:9717aced",
+   "sourceId": "page-tno",
+   "field": "status",
+   "from": "open",
+   "to": "closed",
+   "evidence": "https://www.tno.nl/en/careers/vacancies/2026/12/internship-determining-biomechanical/",
+   "reason": "The application system reports the posting no longer exists"
+  },
+  {
    "at": "2026-12-29T12:33:34.185Z",
    "type": "closed",
    "id": "page-tno:0ceb539b",
