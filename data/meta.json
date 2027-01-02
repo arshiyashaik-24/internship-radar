@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "lastRunAt": "2027-01-01T12:49:34.506Z",
+ "lastRunAt": "2027-01-02T11:29:29.328Z",
  "lastRunStatus": "partial",
  "lastSuccessfulRunAt": null,
- "lastDataRefreshAt": "2027-01-01T12:49:34.506Z",
+ "lastDataRefreshAt": "2027-01-02T11:29:29.328Z",
  "targetCycle": 2027,
  "counts": {
   "stored": 217,
